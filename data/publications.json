@@ -11,6 +11,10 @@
     ],
     "links": [
       {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2026.findings-emnlp.607/"
+      },
+      {
         "label": "HuggingFace",
         "url": "https://huggingface.co/collections/MediKo/mediko"
       }
