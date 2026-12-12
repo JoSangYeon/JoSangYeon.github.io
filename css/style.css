@@ -171,6 +171,13 @@ section { padding-top: 44px; }
   border: 1px solid var(--border);
   display: block;
 }
+/* 마우스를 올리면 두 번째 사진으로 전환 */
+.hero-photo { position: relative; }
+.hero-photo .hover-alt {
+  position: absolute; top: 0; left: 0;
+  opacity: 0; transition: opacity .3s ease;
+}
+.hero-photo:hover .hover-alt { opacity: 1; }
 .contacts { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
 .contacts a {
   display: inline-flex; align-items: center; gap: 6px;
