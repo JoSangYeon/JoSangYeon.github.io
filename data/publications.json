@@ -22,7 +22,7 @@
   },
   {
     "id": "C5",
-    "title": "VividAC: Visually Informed and Visually Interactive Audio Captioning for Enhancing Audio-Visual Question Answering",
+    "title": "VividAC: Visually Informed and Visually Interacted Audio Captioning for Enhancing Audio-Visual Question Answering",
     "authors": "Mingi Kim, Jaehoon Go, Jinkwon Hwang, Sangyeon Cho, Sunjae Yoon, Junyeong Kim*",
     "venue": "Interspeech (Oral)",
     "year": 2026,
@@ -30,7 +30,12 @@
       "multimodal",
       "audio"
     ],
-    "links": []
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.isca-archive.org/interspeech_2026/kim26y_interspeech.html"
+      }
+    ]
   },
   {
     "id": "C4",
